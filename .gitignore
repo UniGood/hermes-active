@@ -15,3 +15,4 @@ frontend/dist/
 
 # AI agent run results
 *-result.json
+*-task.md
