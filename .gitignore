@@ -12,3 +12,6 @@ frontend/dist/
 *.tmp
 *.bak
 .DS_Store
+
+# AI agent run results
+*-result.json
